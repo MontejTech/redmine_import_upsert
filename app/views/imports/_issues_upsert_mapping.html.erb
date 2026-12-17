@@ -1,0 +1,26 @@
+<fieldset class="box tabular">
+  <legend><%= l(:label_upsert_update_existing) %></legend>
+  <p>
+    <label for="import_mapping_issue_id"><%= l(:label_upsert_issue_id) %></label>
+    <%= mapping_select_tag @import, 'issue_id' %>
+    <em class="info"><%= l(:text_upsert_issue_id_help) %></em>
+  </p>
+  <p>
+    <label for="import_mapping_upsert_match_subject"><%= l(:label_upsert_match_subject) %></label>
+    <%= check_box_tag 'import_settings[mapping][upsert_match_subject]', '1', @import.upsert_match_subject?,
+          :id => 'import_mapping_upsert_match_subject' %>
+    <em class="info"><%= l(:text_upsert_match_subject_help) %></em>
+  </p>
+  <p>
+    <label for="import_mapping_upsert_blank"><%= l(:label_upsert_blank) %></label>
+    <%= select_tag 'import_settings[mapping][upsert_blank]',
+          options_for_select([[l(:label_upsert_blank_keep), 'keep'], [l(:label_upsert_blank_clear), 'clear']],
+                             @import.mapping['upsert_blank']),
+          :id => 'import_mapping_upsert_blank' %>
+  </p>
+  <p>
+    <label for="import_mapping_upsert_notes"><%= l(:label_upsert_notes) %></label>
+    <%= text_field_tag 'import_settings[mapping][upsert_notes]', @import.mapping['upsert_notes'],
+          :id => 'import_mapping_upsert_notes', :size => 60 %>
+  </p>
+</fieldset>

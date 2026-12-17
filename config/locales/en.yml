@@ -1,0 +1,21 @@
+en:
+  label_upsert_issue_id_column: "#"
+  label_upsert_update_existing: Update existing issues
+  label_upsert_issue_id: ID
+  text_upsert_issue_id_help: "Rows with an ID update that issue, rows with an empty ID are created. Unknown IDs are rejected."
+  label_upsert_match_subject: Match by subject
+  text_upsert_match_subject_help: "Rows without an ID update the issue with the same subject in the project and tracker chosen below; no match creates a new issue, several matches reject the row."
+  label_upsert_blank: Empty cells
+  label_upsert_blank_keep: Keep the current value
+  label_upsert_blank_clear: Clear the value
+  label_upsert_notes: Note on updated issues
+  text_upsert_summary: "%{created} created, %{updated} updated, %{unchanged} unchanged (identical values)."
+
+  upsert_error_invalid_id: "Invalid issue ID \"%{value}\"."
+  upsert_error_not_found: "Issue #%{id} does not exist or is not visible to you."
+  upsert_error_not_editable: "You are not allowed to edit issue #%{id}."
+  upsert_error_no_project: "Select a project to match issues by subject."
+  upsert_error_no_tracker: "Select a tracker (or map a tracker column) to match issues by subject."
+  upsert_error_ambiguous: "Subject \"%{subject}\" matches several issues (%{ids}); use the ID column."
+  upsert_error_unknown_value: "%{field}: \"%{value}\" was not found."
+  upsert_error_parent_format: "Parent issue \"%{value}\" must be written as #ID when updating an existing issue."
